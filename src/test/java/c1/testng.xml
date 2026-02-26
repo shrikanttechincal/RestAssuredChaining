@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="c1.CreateUser"/>
+      <class name="c1.GetUser"/>
+      <class name="c1.UpdateUser"/>
+      <class name="c1.DeleteUser"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

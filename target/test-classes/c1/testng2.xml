@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+
+    <test name="Test1">
+    <classes>
+      <class name="c1.CreateUser"/>
+    </classes>
+  </test>
+  
+    <test name="Test2">
+    <classes>
+      <class name="c1.GetUser"/>
+    </classes>
+  </test> 
+  
+    <test name="Test3">
+    <classes>
+      <class name="c1.UpdateUser"/>
+    </classes>
+  </test> 
+  
+  <test name="Test4">
+    <classes>
+      <class name="c1.DeleteUser"/>
+    </classes>
+    </test> 
+</suite> 
