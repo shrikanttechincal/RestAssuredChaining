@@ -1,69 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-25T18:16:11 IST" name="Suite" finished-at="2026-02-25T18:16:17 IST" duration-ms="5855">
+  <suite started-at="2026-02-26T17:50:17 IST" name="Default suite" finished-at="2026-02-26T17:50:22 IST" duration-ms="5188">
     <groups>
     </groups>
-    <test started-at="2026-02-25T18:16:11 IST" name="Test1" finished-at="2026-02-25T18:16:16 IST" duration-ms="4685">
-      <class name="c1.CreateUser">
-        <test-method signature="test_createUser(org.testng.ITestContext)[pri:0, instance:c1.CreateUser@738dc9b]" started-at="2026-02-25T18:16:12 IST" name="test_createUser" finished-at="2026-02-25T18:16:16 IST" duration-ms="4599" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@1224144a]]>
-              </value>
-            </param>
-          </params>
+    <test started-at="2026-02-26T17:50:17 IST" name="Default test" finished-at="2026-02-26T17:50:22 IST" duration-ms="5188">
+      <class name="c2.HashMapResponse">
+        <test-method signature="testPostUsingHashmap()[pri:0, instance:c2.HashMapResponse@644baf4a]" started-at="2026-02-26T17:50:17 IST" name="testPostUsingHashmap" finished-at="2026-02-26T17:50:22 IST" duration-ms="5084" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- test_createUser -->
-      </class> <!-- c1.CreateUser -->
-    </test> <!-- Test1 -->
-    <test started-at="2026-02-25T18:16:16 IST" name="Test2" finished-at="2026-02-25T18:16:17 IST" duration-ms="471">
-      <class name="c1.GetUser">
-        <test-method signature="testGetUser(org.testng.ITestContext)[pri:0, instance:c1.GetUser@6caf0677]" started-at="2026-02-25T18:16:16 IST" name="testGetUser" finished-at="2026-02-25T18:16:17 IST" duration-ms="460" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@26c6288d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testGetUser -->
-      </class> <!-- c1.GetUser -->
-    </test> <!-- Test2 -->
-    <test started-at="2026-02-25T18:16:17 IST" name="Test3" finished-at="2026-02-25T18:16:17 IST" duration-ms="338">
-      <class name="c1.UpdateUser">
-        <test-method signature="test_updateUser(org.testng.ITestContext)[pri:0, instance:c1.UpdateUser@273444fe]" started-at="2026-02-25T18:16:17 IST" name="test_updateUser" finished-at="2026-02-25T18:16:17 IST" duration-ms="332" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@7e9a836]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test_updateUser -->
-      </class> <!-- c1.UpdateUser -->
-    </test> <!-- Test3 -->
-    <test started-at="2026-02-25T18:16:17 IST" name="Test4" finished-at="2026-02-25T18:16:17 IST" duration-ms="242">
-      <class name="c1.DeleteUser">
-        <test-method signature="testDeleteUser(org.testng.ITestContext)[pri:0, instance:c1.DeleteUser@48bb62]" started-at="2026-02-25T18:16:17 IST" name="testDeleteUser" finished-at="2026-02-25T18:16:17 IST" duration-ms="235" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@7a57c5d9]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testDeleteUser -->
-      </class> <!-- c1.DeleteUser -->
-    </test> <!-- Test4 -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- testPostUsingHashmap -->
+      </class> <!-- c2.HashMapResponse -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

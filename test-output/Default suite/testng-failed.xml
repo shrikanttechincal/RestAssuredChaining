@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="c1.CreateUser">
+      <class name="c2.HashMapResponse">
         <methods>
-          <include name="test_createUser"/>
+          <include name="testPostUsingHashmap"/>
         </methods>
-      </class> <!-- c1.CreateUser -->
+      </class> <!-- c2.HashMapResponse -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
